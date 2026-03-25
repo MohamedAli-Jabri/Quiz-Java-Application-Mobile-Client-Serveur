@@ -150,7 +150,6 @@ MONGO_URI=mongodb+srv://<user>:<password>@<cluster>.mongodb.net/quizdb?...
 PORT=3000
 ```
 
-> 🔒 **Ne jamais committer le fichier `.env`** — il est dans le `.gitignore`.
 
 ---
 
