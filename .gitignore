@@ -1,0 +1,30 @@
+# ============================================================
+# .gitignore — Racine du projet Quiz Java Mobile
+# ============================================================
+
+# ——— Backend Node.js ———
+quiz-backend/.env
+quiz-backend/node_modules/
+quiz-backend/*.log
+quiz-backend/npm-debug.log*
+quiz-backend/yarn-debug.log*
+quiz-backend/yarn-error.log*
+
+# ——— Flutter ———
+quiz_app/.dart_tool/
+quiz_app/.flutter-plugins
+quiz_app/.flutter-plugins-dependencies
+quiz_app/.pub-cache/
+quiz_app/.pub/
+quiz_app/build/
+quiz_app/.idea/
+quiz_app/*.iml
+quiz_app/android/app/debug/
+quiz_app/android/app/profile/
+quiz_app/android/app/release/
+
+# ——— OS / IDE ———
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
